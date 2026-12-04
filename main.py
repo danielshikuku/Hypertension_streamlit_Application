@@ -315,7 +315,7 @@ elif page == "Findings & Limitations":
 8. **How well can the models predict blood pressure and hypertension and which factors matter most** I used four methods to predict systolic blood pressure based on demographic data, anthropometry, clinical and lifestyle factors and the one that worked best was ridge regression, with MAE cross-validated at 8.38 mmHg, compared to 13.34 mmHg for the mean only benchmark. In the test sample, it had an R2 value of 0.581 and predicted the blood pressure value with an average error of 8.3 mmHg.
 9. **What do the findings mean for clinical staff and which factors are modifiable, non-modifiable or only weakly associated** These findings could be used to guide population-level prevention and health education, but not for diagnosis or causal inferences. Preprocessing retained records while making missingness visible, engineered features supported meaningful comparisons. The project contributes an exploration and communication design for clinical staff.
 
-**Model:** a logistic regression without blood pressure identified about 79% of hypertensive patients (AUC ≈ 0.85), with age as the strongest predictor.
+**Model:** a logistic regression without blood pressure identified about 90% of hypertensive patients (AUC = 0.973), with age as the strongest predictor.
 """)
     st.title("How these findings can help a clinical officer")
     st.markdown("""
