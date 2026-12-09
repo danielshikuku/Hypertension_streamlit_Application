@@ -336,6 +336,104 @@ elif page == "Findings & Limitations":
 - **Unknown alcohol group** is not a true drinking category, so don't read its low hypertension rate as "healthier".
 - **Association is not causation**, and the tests look at one factor at a time.
 """)  
+  
+    # Download Findings and Limitations
+    findings_report = """
+HYPERTENSION RISK ANALYSIS
+FINDINGS AND LIMITATIONS
+
+KEY FINDINGS
+
+1. Age is the strongest factor.
+Hypertension prevalence increases with age:
+14% (less than 30), 22% (30-44), 38% (45-59),
+58% (more than 60).
+
+2. Body mass index.
+Obese patients (48%) are twice as likely to be
+hypertensive as normal-weight patients (21%).
+
+3. Salt and physical activity.
+Very high salt consumption is associated with
+54% hypertension prevalence compared to 18%
+for low salt consumption.
+
+4. Risk compounds.
+Only 8% of people under 30 with normal weight
+have hypertension, compared to 72% of people
+aged 60+ who are obese.
+
+5. Gender and family history.
+Men (43%) and those with a family history (44%)
+have higher rates than women (27%) and those
+without a family history (30%).
+
+6. Weaker factors.
+Heavy drinking, very high stress and smoking
+history showed weaker associations.
+
+7. Age and gender.
+Hypertension prevalence increases with age
+in both males and females.
+
+8. Predictive modelling.
+The model achieved an R2 value of 0.581
+and an average prediction error of 8.3 mmHg
+for systolic blood pressure.
+
+9. Clinical implications.
+The findings can guide population-level
+prevention and health education, but cannot
+establish diagnosis or causation.
+
+HOW FINDINGS CAN HELP CLINICAL OFFICERS
+
+- Target screening towards older adults.
+- Identify modifiable lifestyle risks.
+- Consider combined age and BMI risks.
+- Consider family history and gender.
+- Avoid over-interpreting weak associations.
+- Use blood pressure measurements to confirm
+  hypertension.
+- Use predictive models only as supporting tools.
+
+LIMITATIONS
+
+1. Missing data:
+The raw dataset contained missing values in
+eight columns.
+
+2. Imputation:
+About 27% of alcohol data was missing and
+coded as Unknown. Other columns were filled
+using median or mode imputation.
+
+3. Unknown alcohol group:
+Unknown is not a true drinking category.
+Its hypertension rate should not be interpreted
+as evidence of healthier behaviour.
+
+4. Association is not causation:
+The statistical tests examine individual factors
+and do not establish causal relationships.
+
+CONCLUSION
+
+The findings support further investigation of
+age, BMI, salt intake, physical activity and
+family history in hypertension screening.
+Clinical assessment and actual blood pressure
+measurement remain essential.
+"""
+
+    st.download_button(
+        label="Download Findings & Limitations",
+        data=findings_report,
+        file_name="Hypertension_Findings_and_Limitations.txt",
+        mime="text/plain",
+        use_container_width=True
+    )
+
 elif page == "Conclution & Next step":
     st.title("Conclusion")
     st.write("Higher hypertension prevalence appeared among older participants, males, sedentary participants, those reporting high salt intake or very high stress, obese participants and those with a family history. The hypertension group also had higher fasting glucose and cholesterol averages, but there was minimal difference in creatinine. These findings could be used to guide population-level prevention and health education, but not for diagnosis or causal inferences. Preprocessing retained records while making missingness visible; engineered features supported meaningful comparisons. The project contributes an exploration and communication design for clinical staff. Limitations are lack of alcohol data, questionable waist measurements, possible confounding, and uncertain representativeness and unresolved prevalence discrepancy.")
