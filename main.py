@@ -445,9 +445,15 @@ elif page == "Critical Reflection and Future Improvement":
 
     st.subheader("Critical Reflection")
     st.write("""
-    I have come to understand from this project that the most obvious pattern isn't the best. The most consistent recommendations from practice were to make clinically meaningful bands (i.e. illustrate the interaction between risk of low weight and risk of high drinking weight – 8% of young normal weight patients and 72% of overweight patients aged 60+ years) and to make missingness apparent (e.g. say "Unknown" instead of "Drinking", when the data is missing). Age was the most influential variable - Hypertension prevalence increases with age as follows: 14% (less than 30), 22% (30-44), 38% (45-59), 58% (more than 60). Patients aged more than 60 years are four times more likely to be hypertensive than those who are less than 30 years old. The average age of hypertensive patients is 57 years compared to 44 years for other patients. Age was the largest predictor in both statistical tests and models.
+    Interpreting Results Without Clinical Expertise
 
-This finding can help clinical officers in target screening. Age is the strongest factor, with prevalence of 14% under 30 and 58% over 60. This supports the argument for focusing blood pressure checks on older adults and the age-by-BMI pattern (8% in young, normal-weight patients compared with 72% in obese patients over 60) shows where screening is most likely to identify undiagnosed cases.I had a previous result from a former-smoker and found that it was a turning point because I felt that there were no drawbacks to quitting smoking.
+Results were associations, not cause and effect, and it was a real challenge to distinguish between cause and effect. An important thing for me as a student was deciding whether a pattern, like former smokers having a higher rate of hypertension, was real or an artefact of the data. Stating the results of the statistics without a supporting argument could lead to overstating the statistical evidence. This made me aware that I had to be careful with the recommendations I was making and that I had to present the results as direction for further investigation, instead of definitive recommendations for clinical practice.
+
+Time Management with Other Responsibilities
+
+One of the most difficult things to deal with was the fixed deadline. The conflict between project and coursework/revision and other tasks was there at all times, deciding what to work on and what to leave out.
+
+I have come to understand from this project that the most obvious pattern isn't the best. The most consistent recommendations from practice were to make clinically meaningful bands (i.e. illustrate the interaction between risk of low weight and risk of high drinking weight – 8% of young normal weight patients and 72% of overweight patients aged 60+ years) and to make missingness apparent (e.g. say "Unknown" instead of "Drinking", when the data is missing).
     """)
 
     st.subheader("Future Improvement")
