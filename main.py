@@ -453,7 +453,9 @@ Time Management with Other Responsibilities
 
 One of the most difficult things to deal with was the fixed deadline. The conflict between project and coursework/revision and other tasks was there at all times, deciding what to work on and what to leave out.
 
-I have come to understand from this project that the most obvious pattern isn't the best. The most consistent recommendations from practice were to make clinically meaningful bands (i.e. illustrate the interaction between risk of low weight and risk of high drinking weight – 8% of young normal weight patients and 72% of overweight patients aged 60+ years) and to make missingness apparent (e.g. say "Unknown" instead of "Drinking", when the data is missing).
+I have come to understand from this project that the most obvious pattern isn't the best. 
+
+The most consistent recommendations from practice were to make clinically meaningful bands (i.e. illustrate the interaction between risk of low weight and risk of high drinking weight – 8% of young normal weight patients and 72% of overweight patients aged 60+ years) and to make missingness apparent (e.g. say "Unknown" instead of "Drinking", when the data is missing).
     """)
 
     st.subheader("Future Improvement")
